@@ -62,7 +62,7 @@
         ['profil.html', 'Profil', 'profil'],
         ['bts-sio.html', 'BTS SIO', 'bts'],
         ['realisations.html', 'Réalisations', 'realisations'],
-        ['veille.html', 'Veille', 'veille'],
+        ['veille.html', 'Veille technologique', 'veille'],
         ['contact.html', 'Contact', 'contact']
     ];
     var actif = page === 'realisation' ? 'realisations' : page;
@@ -107,7 +107,7 @@
             '<section><h2>Accès rapides</h2><div class="grille">' +
             carteLien('profil.html', 'Mon profil', 'Parcours, expériences et CV.') +
             carteLien('realisations.html', 'Mes réalisations', D.realisations.length + ' réalisation(s) et le tableau des compétences.') +
-            carteLien('veille.html', 'Ma veille', D.veille.sujet + '.') +
+            carteLien('veille.html', 'Ma veille technologique', D.veille.sujet + '.') +
             carteLien('contact.html', 'Me contacter', id.email) +
             '</div></section>';
     }
